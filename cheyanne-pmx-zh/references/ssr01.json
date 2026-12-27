@@ -1,0 +1,1690 @@
+{
+ "revision": "22269fdb685787ae17955878132471cbd776a9bd",
+ "shaders": {
+  "0003": "gf_shader/pbr/character/uber",
+  "0023": "gf_shader/pbr/character/ubertrans",
+  "0034": "gf_shader/pbr/character/eyeblend_add",
+  "0037": "gf_shader/pbr/character/eye",
+  "0040": "gf_shader/pbr/character/eyeblend_multiply"
+ },
+ "meshes": {
+  "0001": {
+   "name": "c_CheyanneSSR01_slg_body_lod0",
+   "materials": [
+    "0002"
+   ],
+   "enabled": 1,
+   "bones": 30,
+   "root": "Root_M",
+   "vertexCount": 1804,
+   "triangles": [
+    3276
+   ],
+   "uv0": "float16",
+   "uv1": false,
+   "pmxGroups": [
+    [
+     11
+    ]
+   ],
+   "basis": "partial-uv",
+   "palette": [
+    "Root_M",
+    "Chest_M",
+    "Neck_M",
+    "Head_M",
+    "Scapula_R",
+    "Scapula_L",
+    "Hip_R",
+    "HipPart1_R",
+    "Knee_R",
+    "KneePart1_R",
+    "Leg_R_Fix",
+    "Knee_R_Fix",
+    "Knee_R_Shrink",
+    "HipPart1_R_Fix",
+    "LegFront_R",
+    "Hip_R_Fix",
+    "Hip_L",
+    "HipPart1_L",
+    "Knee_L",
+    "KneePart1_L",
+    "Leg_L_Fix",
+    "Knee_L_Fix",
+    "Knee_L_Shrink",
+    "HipPart1_L_Fix",
+    "LegFront_L",
+    "Hip_L_Fix",
+    "Butt_L_Side",
+    "Butt_L_Back01",
+    "Butt_R_Back01",
+    "Butt_R_Side"
+   ]
+  },
+  "0008": {
+   "name": "c_CheyanneSSR01_slg_cloth1_lod0",
+   "materials": [
+    "0009",
+    "0014"
+   ],
+   "enabled": 1,
+   "bones": 111,
+   "root": "Root_M",
+   "vertexCount": 17935,
+   "triangles": [
+    20385,
+    3512
+   ],
+   "uv0": "float16",
+   "uv1": false,
+   "pmxGroups": [
+    [
+     12,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    [
+     15
+    ]
+   ],
+   "basis": "partial-uv",
+   "palette": [
+    "Root_M",
+    "Spine1_M",
+    "Spine2_M",
+    "Chest_M",
+    "Neck_M",
+    "Head_M",
+    "Hat01",
+    "Hat02",
+    "Scapula_R",
+    "Shoulder_R",
+    "ShoulderPart1_R",
+    "Elbow_R",
+    "ElbowPart1_R",
+    "ElbowPart2_R",
+    "ElbowPart3_R",
+    "Wrist_R",
+    "MiddleFinger1_R",
+    "MiddleFinger2_R",
+    "MiddleFinger3_R",
+    "ThumbFinger1_R",
+    "ThumbFinger2_R",
+    "ThumbFinger3_R",
+    "IndexFinger1_R",
+    "IndexFinger2_R",
+    "IndexFinger3_R",
+    "Cup_R",
+    "PinkyFinger1_R",
+    "PinkyFinger2_R",
+    "PinkyFinger3_R",
+    "RingFinger1_R",
+    "RingFinger2_R",
+    "RingFinger3_R",
+    "Arm_R_Fix",
+    "Elbow_R_Fix",
+    "Elbow_R_Shrink",
+    "ShoulderPart1_R_Fix",
+    "Shoulder_R_Fix",
+    "Scapula_L",
+    "Shoulder_L",
+    "ShoulderPart1_L",
+    "Elbow_L",
+    "ElbowPart1_L",
+    "ElbowPart2_L",
+    "ElbowPart3_L",
+    "Wrist_L",
+    "MiddleFinger1_L",
+    "MiddleFinger2_L",
+    "MiddleFinger3_L",
+    "ThumbFinger1_L",
+    "ThumbFinger2_L",
+    "ThumbFinger3_L",
+    "IndexFinger1_L",
+    "IndexFinger2_L",
+    "IndexFinger3_L",
+    "Cup_L",
+    "PinkyFinger1_L",
+    "PinkyFinger2_L",
+    "PinkyFinger3_L",
+    "RingFinger1_L",
+    "RingFinger2_L",
+    "RingFinger3_L",
+    "Arm_L_Fix",
+    "Elbow_L_Fix",
+    "Elbow_L_Shrink",
+    "ShoulderPart1_L_Fix",
+    "Shoulder_L_Fix",
+    "Chest_L",
+    "Chest_R",
+    "Cloth_RB01",
+    "Cloth_RB02",
+    "Cloth_RB03",
+    "Cloth_RB04",
+    "Cloth_RF01",
+    "Cloth_RF02",
+    "Cloth_RF03",
+    "Cloth_RF04",
+    "Cloth_LB01",
+    "Cloth_LB02",
+    "Cloth_LB03",
+    "Cloth_LB04",
+    "Cloth_LF01",
+    "Cloth_LF02",
+    "Cloth_LF03",
+    "Cloth_LF04",
+    "Cloth_L01",
+    "Cloth_L02",
+    "Cloth_L03",
+    "Cloth_L04",
+    "Cloth_R01",
+    "Cloth_R02",
+    "Cloth_R03",
+    "Cloth_R04",
+    "Hip_R",
+    "HipPart1_R",
+    "LegFront_R",
+    "Hip_R_Fix",
+    "Hip_L",
+    "HipPart1_L",
+    "LegFront_L",
+    "Hip_L_Fix",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "Butt_L_Back01",
+    "Butt_L_Back02",
+    "Butt_R_Front",
+    "Butt_R_Back01",
+    "Butt_R_Back02",
+    "Butt_R_Side",
+    "hat",
+    "card02",
+    "card01"
+   ]
+  },
+  "0015": {
+   "name": "c_CheyanneSSR01_slg_hair_lod0",
+   "materials": [
+    "0016",
+    "0016"
+   ],
+   "enabled": 1,
+   "bones": 25,
+   "root": "Neck_M",
+   "vertexCount": 6240,
+   "triangles": [
+    4878,
+    3155
+   ],
+   "uv0": "float16",
+   "uv1": true,
+   "pmxGroups": [
+    [
+     29
+    ],
+    [
+     30
+    ]
+   ],
+   "basis": "partial-uv",
+   "palette": [
+    "Neck_M",
+    "Head_M",
+    "Hair_MB01",
+    "Hair_MB02",
+    "Hair_MB03",
+    "Hair_MB04",
+    "Hair_Up01",
+    "Hair_Up02",
+    "Hair_L01",
+    "Hair_L02",
+    "Hair_L03",
+    "Hair_L04",
+    "Hair_R01",
+    "Hair_R02",
+    "Hair_R03",
+    "Hair_R04",
+    "Hair_LF01",
+    "Hair_LF02",
+    "Hair_LF03",
+    "Hair_RF01",
+    "Hair_RF02",
+    "Hair_RF03",
+    "Hair_MF01",
+    "Hair_MF02",
+    "Hair_MF03"
+   ]
+  },
+  "0021": {
+   "name": "c_CheyanneSSR01_slg_cloth5_trans_lod0",
+   "materials": [
+    "0022"
+   ],
+   "enabled": 1,
+   "bones": 12,
+   "root": "Elbow_R_Sec",
+   "vertexCount": 61,
+   "triangles": [
+    52
+   ],
+   "uv0": "float32",
+   "uv1": false,
+   "pmxGroups": [
+    [
+     27
+    ]
+   ],
+   "basis": "partial-uv",
+   "palette": [
+    "Elbow_R_Shrink",
+    "Elbow_L_Shrink",
+    "ShoulderPart1_R_sec",
+    "ShoulderPart_R_Fix_Sec",
+    "Coat_R01_Sec",
+    "ShoulderPart1_L_sec",
+    "ShoulderPart_L_Fix_Sec",
+    "Coat_L01_Sec",
+    "Elbow_L_Sec",
+    "Elbow_R_Sec",
+    "Backpack",
+    "card02"
+   ]
+  },
+  "0027": {
+   "name": "c_CheyanneSSR01_slg_face_lod0",
+   "materials": [
+    "0028",
+    "0032",
+    "0033",
+    "0036",
+    "0039"
+   ],
+   "enabled": 1,
+   "bones": 3,
+   "root": "Head_M",
+   "vertexCount": 2939,
+   "triangles": [
+    3110,
+    484,
+    144,
+    144,
+    80
+   ],
+   "uv0": "float32",
+   "uv1": true,
+   "pmxGroups": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     6,
+     7,
+     8
+    ],
+    [
+     10
+    ],
+    [
+     9
+    ],
+    [
+     28
+    ]
+   ],
+   "basis": "uv-triangles",
+   "palette": [
+    "Head_M",
+    "Face_Eye_L",
+    "Face_Eye_R"
+   ]
+  },
+  "0041": {
+   "name": "c_CheyanneSSR01_slg_cloth4_trans_lod0",
+   "materials": [
+    "0042"
+   ],
+   "enabled": 1,
+   "bones": 42,
+   "root": "Coat_LB01",
+   "vertexCount": 440,
+   "triangles": [
+    314
+   ],
+   "uv0": "float16",
+   "uv1": false,
+   "pmxGroups": [
+    [
+     31
+    ]
+   ],
+   "basis": "partial-uv",
+   "palette": [
+    "Elbow_R",
+    "ShoulderPart1_R_sec",
+    "ShoulderPart_R_Fix_Sec",
+    "Coat_RF01",
+    "Coat_RF02",
+    "Coat_RF03",
+    "Coat_RF04",
+    "Coat_RF05",
+    "Coat_R02",
+    "Coat_R03",
+    "Coat_RB01",
+    "Coat_RB02",
+    "Coat_RB03",
+    "Coat_RB04",
+    "Coat_RB05",
+    "Coat_R01_Sec",
+    "Coat_R02_Sec",
+    "Coat_MR03",
+    "Coat_MR04",
+    "Coat_MR05",
+    "Coat_MR06",
+    "Elbow_L",
+    "ShoulderPart1_L_sec",
+    "ShoulderPart_L_Fix_Sec",
+    "Coat_LF01",
+    "Coat_LF02",
+    "Coat_LF03",
+    "Coat_LF04",
+    "Coat_LF05",
+    "Coat_L02",
+    "Coat_L03",
+    "Coat_LB01",
+    "Coat_LB02",
+    "Coat_LB03",
+    "Coat_LB04",
+    "Coat_LB05",
+    "Coat_L01_Sec",
+    "Coat_L02_Sec",
+    "Coat_ML03",
+    "Coat_ML04",
+    "Coat_ML05",
+    "Coat_ML06"
+   ]
+  },
+  "0046": {
+   "name": "c_CheyanneSSR01_slg_cloth3_trans_lod0",
+   "materials": [
+    "0047"
+   ],
+   "enabled": 1,
+   "bones": 1,
+   "root": "Backpack",
+   "vertexCount": 537,
+   "triangles": [
+    590
+   ],
+   "uv0": "float16",
+   "uv1": false,
+   "pmxGroups": [
+    [
+     32
+    ]
+   ],
+   "basis": "partial-uv",
+   "palette": [
+    "Backpack"
+   ]
+  },
+  "0051": {
+   "name": "c_CheyanneSSR01_slg_cloth3_lod0",
+   "materials": [
+    "0052",
+    "0056"
+   ],
+   "enabled": 1,
+   "bones": 28,
+   "root": "Chest_M",
+   "vertexCount": 19192,
+   "triangles": [
+    580,
+    19670
+   ],
+   "uv0": "float16",
+   "uv1": false,
+   "pmxGroups": [
+    [
+     25
+    ],
+    [
+     22,
+     26
+    ]
+   ],
+   "basis": "partial-uv",
+   "palette": [
+    "Chest_M",
+    "Walkie_alkie",
+    "Radio",
+    "Backpack",
+    "Ribbon_L01",
+    "Ribbon_L02",
+    "Ribbon_L03",
+    "Ribbon_L04",
+    "Ribbon_L05",
+    "Ribbon_R01",
+    "Ribbon_R02",
+    "Ribbon_R03",
+    "Ribbon_R04",
+    "Ribbon_R05",
+    "Earphones",
+    "Satchel",
+    "KneePart1_R",
+    "Micphone001",
+    "Micphone002",
+    "Micphone01",
+    "Micphone02",
+    "Micphone04",
+    "Micphone05",
+    "Micphone06",
+    "Micphone07",
+    "Micphone003",
+    "Micphone03",
+    "Blad"
+   ]
+  },
+  "0057": {
+   "name": "c_CheyanneSSR01_slg_cloth2_lod0",
+   "materials": [
+    "0058",
+    "0062"
+   ],
+   "enabled": 1,
+   "bones": 73,
+   "root": "Coat_ML01",
+   "vertexCount": 17955,
+   "triangles": [
+    12548,
+    9269
+   ],
+   "uv0": "float16",
+   "uv1": false,
+   "pmxGroups": [
+    [
+     21,
+     23,
+     24
+    ],
+    [
+     21
+    ]
+   ],
+   "basis": "partial-uv",
+   "palette": [
+    "ElbowPart3_R_Sec",
+    "ElbowPart2_R_Sec",
+    "ElbowPart1_R_Sec",
+    "Elbow_R_Shrink",
+    "Arm_R_Fix_Sec",
+    "Elbow_R_Fix_Sec1",
+    "ShoulderPart1_R_sec",
+    "ShoulderPart_R_Fix_Sec",
+    "Coat_RF01",
+    "Coat_RF02",
+    "Coat_RF03",
+    "Coat_RF04",
+    "Coat_RF05",
+    "Coat_R01",
+    "Coat_R02",
+    "Coat_R03",
+    "Coat_R04",
+    "Coat_RB01",
+    "Coat_RB02",
+    "Coat_RB03",
+    "Coat_RB04",
+    "Coat_RB05",
+    "Coat_R01_Sec",
+    "Coat_R02_Sec",
+    "Coat_MR01",
+    "Coat_MR02",
+    "Coat_MR03",
+    "Coat_MR04",
+    "Coat_MR05",
+    "Coat_MR06",
+    "ElbowPart3_L_Sec",
+    "ElbowPart2_L_Sec",
+    "ElbowPart1_L_Sec",
+    "Elbow_L_Shrink",
+    "Arm_L_Fix_Sec",
+    "Elbow_L_Fix_Sec1",
+    "ShoulderPart1_L_sec",
+    "ShoulderPart_L_Fix_Sec",
+    "Coat_LF01",
+    "Coat_LF02",
+    "Coat_LF03",
+    "Coat_LF04",
+    "Coat_LF05",
+    "Coat_L01",
+    "Coat_L02",
+    "Coat_L03",
+    "Coat_L04",
+    "Coat_LB01",
+    "Coat_LB02",
+    "Coat_LB03",
+    "Coat_LB04",
+    "Coat_LB05",
+    "Coat_L01_Sec",
+    "Coat_L02_Sec",
+    "Coat_ML01",
+    "Coat_ML02",
+    "Coat_ML03",
+    "Coat_ML04",
+    "Coat_ML05",
+    "Coat_ML06",
+    "Hoodie",
+    "Knee_R",
+    "KneePart1_R",
+    "Ankle_R",
+    "Toes_R",
+    "Knee_L",
+    "KneePart1_L",
+    "Ankle_L",
+    "Toes_L",
+    "Elbow_R_Sec",
+    "Elbow_L_Sec",
+    "Bullet01",
+    "Bullet02"
+   ]
+  }
+ },
+ "materials": {
+  "0002": {
+   "name": "c_CheyanneSSR01_slg_body_skinuber",
+   "shader": "0003",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0004",
+    "_BumpMap": "0005",
+    "_RMOTex": "0006",
+    "_RampMap": "0007"
+   },
+   "keywords": [
+    "_GI_FLATTEN",
+    "_RAMPMAP"
+   ],
+   "disabled": [
+    "GFCharDirOutline",
+    "GFCharDirOutlineEx",
+    "GFStencilOutline",
+    "GFCharHairTransBattle",
+    "GFCharHairTrans",
+    "GFStencilUnderBG",
+    "GFStencilBGOutline",
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 0,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_Cull": 2,
+    "_Cutoff": 0.5,
+    "_OutlineWidth": 3,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 0,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 0,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0009": {
+   "name": "c_CheyanneSSR01_slg_cloth1_uber",
+   "shader": "0003",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0010",
+    "_BumpMap": "0011",
+    "_RMOTex": "0012",
+    "_RampMap": "0013"
+   },
+   "keywords": [],
+   "disabled": [
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 0,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_BumpScale": 1,
+    "_Cull": 2,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 1,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 1,
+    "_Smoothness": 1,
+    "_SrcBlend": 1,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 0,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 0,
+    "_ZWrite": 1,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0014": {
+   "name": "c_CheyanneSSR01_slg_cloth1_double_uber",
+   "shader": "0003",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0010",
+    "_BumpMap": "0011",
+    "_RMOTex": "0012",
+    "_RampMap": "0013"
+   },
+   "keywords": [
+    "_DOUBLE_SIDED"
+   ],
+   "disabled": [
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 0,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_BumpScale": 1,
+    "_Cull": 0,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 1,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 1,
+    "_Smoothness": 1,
+    "_SrcBlend": 1,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 0,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 0,
+    "_ZWrite": 1,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0016": {
+   "name": "c_CheyanneSSR01_slg_fringeuber",
+   "shader": "0003",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0017",
+    "_BlendTex": "0020",
+    "_RMOTex": "0018",
+    "_RampMap": "0019"
+   },
+   "keywords": [
+    "_ANISOTROPIC_SPECULAR",
+    "_BLEND_UV2",
+    "_RAMPMAP",
+    "_RAMPMAP_INDI",
+    "_SHADOW_ADDITIONAL_BIAS"
+   ],
+   "disabled": [
+    "GFCharDirOutline",
+    "GFCharDirOutlineEx",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG",
+    "GFCharFaceShadow"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 1,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_BumpScale": 1,
+    "_Cull": 2,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 0,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 3,
+    "_PrimarySpecularSmooth": 4,
+    "_SecondSpecularSmooth": 295,
+    "_SpecAtten": 0.2,
+    "_SpecPos": 0.5,
+    "_SpecRange": 1,
+    "_SrcBlend": 1,
+    "_ThirdSpecularSmooth": 500,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 0,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 1,
+    "_ZWrite": 1,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 0.8509804
+    },
+    "_MainColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    },
+    "_PrimarySpecularColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    },
+    "_SecondSpecularColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    },
+    "_ThirdSpecularColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0022": {
+   "name": "c_CheyanneSSR01_slg_cloth5_ubertrans",
+   "shader": "0023",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0024",
+    "_BumpMap": "0025",
+    "_RMOTex": "0026",
+    "_RampMap": "0013"
+   },
+   "keywords": [],
+   "disabled": [
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 0,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_BlendMode": 5,
+    "_BumpScale": 1,
+    "_Cull": 2,
+    "_Cutoff": 0.5,
+    "_DstBlend": 10,
+    "_Metallic": 1,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 1,
+    "_Smoothness": 1,
+    "_SrcBlend": 1,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 0,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 0,
+    "_ZWrite": 0,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0028": {
+   "name": "c_Cheyanne_slg_faceuber",
+   "shader": "0003",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0029",
+    "_BlendTex": "0031",
+    "_RMOTex": "0018",
+    "_RampMap": "0030"
+   },
+   "keywords": [
+    "_ANISOTROPIC_SPECULAR",
+    "_BLEND_UV2",
+    "_GI_FLATTEN",
+    "_RAMPMAP",
+    "_RAMPMAP_INDI",
+    "_USE_BLEND_TEX"
+   ],
+   "disabled": [
+    "GFCharDirOutlineEx",
+    "GFCharHairTransBattle",
+    "GFStencilOutline",
+    "GFCharHairTrans",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG",
+    "GFHairShadow",
+    "GFCharHairTransE"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 1,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0,
+    "_BumpScale": 1,
+    "_Cull": 2,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 0.55,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 3,
+    "_Smoothness": 0.7,
+    "_SrcBlend": 1,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 1,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 1,
+    "_ZWrite": 1,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    },
+    "_MainColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0032": {
+   "name": "c_Cheyanne_slg_eyelashuber",
+   "shader": "0003",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0029",
+    "_BlendTex": "0031",
+    "_RMOTex": "0018",
+    "_RampMap": "0030"
+   },
+   "keywords": [
+    "_ANISOTROPIC_SPECULAR",
+    "_BLEND_UV2",
+    "_GI_FLATTEN",
+    "_RAMPMAP",
+    "_USE_BLEND_TEX"
+   ],
+   "disabled": [
+    "GFCharDirOutlineEx",
+    "GFStencilOutline",
+    "GFCharHairTransBattle",
+    "GFCharHairTrans",
+    "GFStencilUnderBG",
+    "GFStencilBGOutline",
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 1,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_BumpScale": 1,
+    "_Cull": 2,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 0,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 3,
+    "_SrcBlend": 1,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 1,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 1,
+    "_ZWrite": 1,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    },
+    "_MainColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0033": {
+   "name": "c_Cheyanne_slg_eyenewadd",
+   "shader": "0034",
+   "queueOverride": -1,
+   "textures": {
+    "_MainTex": "0035"
+   },
+   "keywords": [],
+   "disabled": [
+    "GFCharDirOutline",
+    "GFCharDirOutlineEx",
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFCharHairTrans",
+    "GFCharHairTransBattle",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_BumpScale": 1,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 0,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 0,
+    "_SpecularIntensity": 2,
+    "_SrcBlend": 1,
+    "_ZWrite": 1,
+    "_MainColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0036": {
+   "name": "c_Cheyanne_slg_eyenew",
+   "shader": "0037",
+   "queueOverride": -1,
+   "textures": {
+    "_MainTex": "0038"
+   },
+   "keywords": [],
+   "disabled": [
+    "GFCharDirOutline",
+    "GFCharDirOutlineEx",
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFCharHairTrans",
+    "GFCharHairTransBattle",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_BumpScale": 1,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 0,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 0,
+    "_SpecularIntensity": 1.35,
+    "_SrcBlend": 1,
+    "_ZWrite": 1,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    },
+    "_MainColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 0.5019608
+    }
+   }
+  },
+  "0039": {
+   "name": "c_Cheyanne_slg_eyenewmul",
+   "shader": "0040",
+   "queueOverride": -1,
+   "textures": {
+    "_MainTex": "0035"
+   },
+   "keywords": [],
+   "disabled": [
+    "GFCharDirOutline",
+    "GFCharDirOutlineEx",
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFCharHairTrans",
+    "GFCharHairTransBattle",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_BumpScale": 1,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 0,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 0,
+    "_SpecularIntensity": 1,
+    "_SrcBlend": 1,
+    "_ZWrite": 1,
+    "_MainColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0042": {
+   "name": "c_CheyanneSSR01_slg_cloth4_ubertrans",
+   "shader": "0023",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0043",
+    "_BumpMap": "0044",
+    "_RMOTex": "0045",
+    "_RampMap": "0013"
+   },
+   "keywords": [],
+   "disabled": [
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 0,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_BlendMode": 5,
+    "_BumpScale": 1,
+    "_Cull": 2,
+    "_Cutoff": 0.5,
+    "_DstBlend": 10,
+    "_Metallic": 1,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 1,
+    "_Smoothness": 1,
+    "_SrcBlend": 1,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 0,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 0,
+    "_ZWrite": 0,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0047": {
+   "name": "c_CheyanneSSR01_slg_cloth3_ubertrans",
+   "shader": "0023",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0048",
+    "_BumpMap": "0049",
+    "_RMOTex": "0050",
+    "_RampMap": "0013"
+   },
+   "keywords": [],
+   "disabled": [
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 0,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_BlendMode": 5,
+    "_BumpScale": 1,
+    "_Cull": 2,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 1,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 1,
+    "_Smoothness": 1,
+    "_SrcBlend": 1,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 0,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 0,
+    "_ZWrite": 1,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 0.3764706
+    }
+   }
+  },
+  "0052": {
+   "name": "c_CheyanneSSR01_slg_cloth3dianchi_uber",
+   "shader": "0003",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0053",
+    "_BumpMap": "0054",
+    "_RMOTex": "0055",
+    "_RampMap": "0013"
+   },
+   "keywords": [],
+   "disabled": [
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 0,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_BumpScale": 1,
+    "_Cull": 2,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 1,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 1,
+    "_Smoothness": 1,
+    "_SrcBlend": 1,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 0,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 0,
+    "_ZWrite": 1,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0056": {
+   "name": "c_CheyanneSSR01_slg_cloth3_uber",
+   "shader": "0003",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0048",
+    "_BumpMap": "0049",
+    "_RMOTex": "0050",
+    "_RampMap": "0013"
+   },
+   "keywords": [],
+   "disabled": [
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 0,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_BumpScale": 1,
+    "_Cull": 2,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 1,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 1,
+    "_Smoothness": 1,
+    "_SrcBlend": 1,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 0,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 0,
+    "_ZWrite": 1,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0058": {
+   "name": "c_CheyanneSSR01_slg_cloth2_uber",
+   "shader": "0003",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0059",
+    "_BumpMap": "0060",
+    "_RMOTex": "0061",
+    "_RampMap": "0013"
+   },
+   "keywords": [],
+   "disabled": [
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 0,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_BumpScale": 1,
+    "_Cull": 2,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 1,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 1,
+    "_Smoothness": 1,
+    "_SrcBlend": 1,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 0,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 0,
+    "_ZWrite": 1,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  },
+  "0062": {
+   "name": "c_CheyanneSSR01_slg_cloth2_double_uber",
+   "shader": "0003",
+   "queueOverride": -1,
+   "textures": {
+    "_BaseMap": "0059",
+    "_BumpMap": "0060",
+    "_RMOTex": "0061",
+    "_RampMap": "0013"
+   },
+   "keywords": [],
+   "disabled": [
+    "GFHairShadow",
+    "GFCharFaceShadow",
+    "GFCharHairTransE",
+    "GFStencilOutline",
+    "GFStencilBGOutline",
+    "GFStencilUnderBG"
+   ],
+   "parameters": {
+    "_AnisotropicSpecular": 0,
+    "_Anisotropy": 1,
+    "_AnisotropyShift": 0.05,
+    "_BumpScale": 1,
+    "_Cull": 0,
+    "_Cutoff": 0.5,
+    "_DstBlend": 0,
+    "_Metallic": 1,
+    "_OcclusionStrength": 1,
+    "_OutlineWidth": 1,
+    "_Smoothness": 1,
+    "_SrcBlend": 1,
+    "_UseAlphaTest": 0,
+    "_UseBlendTex": 0,
+    "_UseRampMap": 1,
+    "_UseSpecularUV2": 0,
+    "_ZWrite": 1,
+    "_BaseColor": {
+     "r": 1,
+     "g": 1,
+     "b": 1,
+     "a": 1
+    }
+   }
+  }
+ },
+ "textures": {
+  "0004": {
+   "name": "c_CheyanneSSR01_slg_body_d",
+   "srgb": true,
+   "candidate": "Textures/body_d.png"
+  },
+  "0005": {
+   "name": "c_CheyanneSSR01_slg_body_n",
+   "srgb": false,
+   "candidate": "normalmap/body_n.png"
+  },
+  "0006": {
+   "name": "c_CheyanneSSR01_slg_body_rmo",
+   "srgb": false,
+   "candidate": "normalmap/body_rmo.png"
+  },
+  "0007": {
+   "name": "RampMap_Linear_RGBAHalf",
+   "srgb": false
+  },
+  "0010": {
+   "name": "c_CheyanneSSR01_slg_cloth1_d",
+   "srgb": true,
+   "candidate": "Textures/c_CheyanneSSR01_slg_cloth1_d.png"
+  },
+  "0011": {
+   "name": "c_CheyanneSSR01_slg_cloth1_n",
+   "srgb": false,
+   "candidate": "normalmap/c_CheyanneSSR01_slg_cloth1_n.png"
+  },
+  "0012": {
+   "name": "c_CheyanneSSR01_slg_cloth1_rmo",
+   "srgb": false,
+   "candidate": "normalmap/c_cheyannessr01_slg_cloth1_rmo_12_04_2025.png"
+  },
+  "0013": {
+   "name": "RampMap_Linear_RGBAHalf",
+   "srgb": false
+  },
+  "0017": {
+   "name": "c_CheyanneSSR01_slg_hair_d",
+   "srgb": true,
+   "candidate": "Textures/c_CheyanneSSR01_slg_hair_d.png"
+  },
+  "0018": {
+   "name": "skinblend",
+   "srgb": true
+  },
+  "0019": {
+   "name": "RampMap_Linear_RGBAHalf",
+   "srgb": false
+  },
+  "0020": {
+   "name": "c_CheyanneSSR01_slg_hair_spc",
+   "srgb": true,
+   "candidate": "normalmap/c_CheyanneSSR01_slg_hair_spc.png"
+  },
+  "0024": {
+   "name": "c_CheyanneSSR01_slg_cloth5_da",
+   "srgb": true,
+   "candidate": "Textures/c_CheyanneSSR01_slg_cloth5_da.png"
+  },
+  "0025": {
+   "name": "c_CheyanneSSR01_slg_cloth5_n",
+   "srgb": false,
+   "candidate": "normalmap/c_CheyanneSSR01_slg_cloth5_n.png"
+  },
+  "0026": {
+   "name": "c_CheyanneSSR01_slg_cloth5_rmo",
+   "srgb": false,
+   "candidate": "normalmap/c_cheyannessr01_slg_cloth5_rmo_12_04_2025.png"
+  },
+  "0029": {
+   "name": "c_Cheyanne_slg_face_d",
+   "srgb": true,
+   "candidate": "Textures/c_Cheyanne_slg_face_d.png"
+  },
+  "0030": {
+   "name": "RampMap_Linear_RGBAHalf",
+   "srgb": false
+  },
+  "0031": {
+   "name": "C_face_b",
+   "srgb": false
+  },
+  "0035": {
+   "name": "c_Cheyanne_slg_eyeblend",
+   "srgb": true,
+   "candidate": "Textures/c_Cheyanne_slg_eyeblend.png"
+  },
+  "0038": {
+   "name": "c_Cheyanne_slg_eye_d",
+   "srgb": true,
+   "candidate": "Textures/c_Cheyanne_slg_eye_d.png"
+  },
+  "0043": {
+   "name": "c_CheyanneSSR01_slg_cloth4_da",
+   "srgb": true,
+   "candidate": "Textures/c_CheyanneSSR01_slg_cloth4_da.png"
+  },
+  "0044": {
+   "name": "c_CheyanneSSR01_slg_cloth4_n",
+   "srgb": false,
+   "candidate": "normalmap/c_CheyanneSSR01_slg_cloth4_n.png"
+  },
+  "0045": {
+   "name": "c_CheyanneSSR01_slg_cloth4_rmo",
+   "srgb": false,
+   "candidate": "normalmap/c_cheyannessr01_slg_cloth4_rmo_12_04_2025.png"
+  },
+  "0048": {
+   "name": "c_CheyanneSSR01_slg_cloth3_d",
+   "srgb": true,
+   "candidate": "Textures/c_CheyanneSSR01_slg_cloth3_d.png"
+  },
+  "0049": {
+   "name": "c_CheyanneSSR01_slg_cloth3_n",
+   "srgb": false,
+   "candidate": "normalmap/c_CheyanneSSR01_slg_cloth3_n.png"
+  },
+  "0050": {
+   "name": "c_CheyanneSSR01_slg_cloth3_rmo",
+   "srgb": false,
+   "candidate": "normalmap/c_cheyannessr01_slg_cloth3_rmo_12_04_2025.png"
+  },
+  "0053": {
+   "name": "c_CheyanneSSR01_slg_cloth3dianchi_d",
+   "srgb": true,
+   "candidate": "Textures/c_CheyanneSSR01_slg_cloth3dianchi_d.png"
+  },
+  "0054": {
+   "name": "c_CheyanneSSR01_slg_cloth3dianchi_n",
+   "srgb": false,
+   "candidate": "normalmap/c_CheyanneSSR01_slg_cloth3dianchi_n.png"
+  },
+  "0055": {
+   "name": "c_CheyanneSSR01_slg_cloth3dianchi_rmo",
+   "srgb": false,
+   "candidate": "normalmap/c_cheyannessr01_slg_cloth3dianchi_rmo_12_04_2025.png"
+  },
+  "0059": {
+   "name": "c_CheyanneSSR01_slg_cloth2_d",
+   "srgb": true,
+   "candidate": "Textures/c_CheyanneSSR01_slg_cloth2_d.png"
+  },
+  "0060": {
+   "name": "c_CheyanneSSR01_slg_cloth2_n",
+   "srgb": false,
+   "candidate": "normalmap/c_CheyanneSSR01_slg_cloth2_n.png"
+  },
+  "0061": {
+   "name": "c_CheyanneSSR01_slg_cloth2_rmo",
+   "srgb": false,
+   "candidate": "normalmap/c_cheyannessr01_slg_cloth2_rmo_12_04_2025.png"
+  }
+ },
+ "events": [
+  {
+   "id": 1070151101,
+   "event": 1511,
+   "clip": "c_CheyanneSSR01_Barracksp_Behave_Stretch"
+  },
+  {
+   "id": 107010201,
+   "event": 102,
+   "clip": "c_CheyanneSSR01_Barracksp_Behave_InspectExclusive"
+  },
+  {
+   "id": 107010202,
+   "event": 102,
+   "clip": "c_CheyanneSSR01_Barracksp_Touch_Gun"
+  },
+  {
+   "id": 1070151001,
+   "event": 1510,
+   "clip": "c_CheyanneSSR01_Barracksp_Behave_Stretch"
+  },
+  {
+   "id": 107010101,
+   "event": 101,
+   "clip": "c_CheyanneSSR01_Barracksp_Camera_Look"
+  },
+  {
+   "id": 107010102,
+   "event": 101,
+   "clip": "c_CheyanneSSR01_Barracksp_Touch_Head"
+  },
+  {
+   "id": 107020101,
+   "event": 201,
+   "clip": "c_CheyanneSSR01_Barracksp_Camera_Look"
+  },
+  {
+   "id": 107020102,
+   "event": 201,
+   "clip": "c_CheyanneSSR01_Barracksp_Camera_Aroud"
+  },
+  {
+   "id": 107020103,
+   "event": 201,
+   "clip": "c_CheyanneSSR01_Barracksp_Touch_Gun"
+  },
+  {
+   "id": 107020104,
+   "event": 201,
+   "clip": "c_CheyanneSSR01_Barracksp_Behave_Stretch"
+  },
+  {
+   "id": 107020105,
+   "event": 201,
+   "clip": "c_CheyanneSSR01_Barracksp_Behave_InspectExclusive"
+  },
+  {
+   "id": 107010601,
+   "event": 106,
+   "clip": "c_CheyanneSSR01_Barracksp_Touch_Pocket"
+  },
+  {
+   "id": 107010401,
+   "event": 104,
+   "clip": "c_CheyanneSSR01_Barracksp_Camera_Aroud"
+  }
+ ],
+ "capsules": [
+  {
+   "event": 1020,
+   "path": "Weapon",
+   "follow": "Weapon_Socket"
+  },
+  {
+   "event": 1040,
+   "path": "root/Root_M",
+   "follow": ""
+  },
+  {
+   "event": 1510,
+   "path": "root/Root_M/Hip_L",
+   "follow": ""
+  },
+  {
+   "event": 1511,
+   "path": "root/Root_M/Hip_R",
+   "follow": ""
+  },
+  {
+   "event": 1011,
+   "path": "root/Root_M/Spine1_M/Spine2_M/Chest_M/Neck_M/Head_M",
+   "follow": ""
+  },
+  {
+   "event": 1060,
+   "path": "root/Root_M/Spine1_M/Spine2_M/Chest_M/Walkie_alkie",
+   "follow": ""
+  }
+ ],
+ "unmapped": [
+  33,
+  34
+ ],
+ "pmxSha256": "48650a04a35b40e0bfba74707a9a517a89aed2ec372f0d6c6f510cbef9f0ce55",
+ "localImages": {
+  "normalmap/body_n.png": "6aabbcf047781724c26dd92304a3f8590cf7ad0201df3b2074292fb7746e222a",
+  "normalmap/body_rmo.png": "25b36bd7bdbc20711fb5bebb86a62b3780dc693bda0620c84a34403b20e76707",
+  "normalmap/c_CheyanneSSR01_slg_cloth1_n.png": "c11fa017905e06b59fe2d4ea88e91bcbaec9fcc0700b6a0fe56fe82fbd9762fe",
+  "normalmap/c_cheyannessr01_slg_cloth1_rmo_12_04_2025.png": "b2d9c493c4ef2250c2032126121c18387a7c2e33844a71fcfcc354458b9fc43b",
+  "normalmap/c_CheyanneSSR01_slg_cloth2_n.png": "7da97837b24de426133c049c4626f277ad9002d4f9beb9144ed11c6e820ee899",
+  "normalmap/c_cheyannessr01_slg_cloth2_rmo_12_04_2025.png": "e10937beb20986ab99a16f390426e5a65057ac28c79b25c771e0ab371d32537c",
+  "normalmap/c_CheyanneSSR01_slg_cloth3dianchi_n.png": "3a182f8b19eefa155be236d5db473d82007ddcfdfb71942c22a486c39e724800",
+  "normalmap/c_cheyannessr01_slg_cloth3dianchi_rmo_12_04_2025.png": "54bb4ff3fa4681bfc2ae3fe87af57269927a14dbe428c8f2611f6f5ec2e79ce4",
+  "normalmap/c_CheyanneSSR01_slg_cloth3_n.png": "35774fe259ef08e2301fd5d955692cbe34044ce994add7ed48a07c3431f7ae33",
+  "normalmap/c_cheyannessr01_slg_cloth3_rmo_12_04_2025.png": "c1727af453496143e21eb6d5bec72497f8b65ebbe92a14470b175d8a340d0f13",
+  "normalmap/c_CheyanneSSR01_slg_cloth4_n.png": "ada3725c6e6d798362f8bb74a76d526ddf8e3a49eb2a2d2d733de1e975f70d38",
+  "normalmap/c_cheyannessr01_slg_cloth4_rmo_12_04_2025.png": "d61d4d561ade095227378abb4fa05e250149321e632cf40349f1623e81291d18",
+  "normalmap/c_CheyanneSSR01_slg_cloth5_n.png": "eb0854fd0dc47658cbaed130a2c17328efdc34995e86c043127ead6a298136ac",
+  "normalmap/c_cheyannessr01_slg_cloth5_rmo_12_04_2025.png": "faecf72cea66281e176f7f76c8a53826575d775a3585d9e27b4a6c5c34c1f3a5",
+  "normalmap/c_CheyanneSSR01_slg_hair_spc.png": "7589818c675513081444eb56cad7449a0e20035751ad2ac4b68fad77f265336e",
+  "spa/DiamondRainbow.png": "16295655b86bb38ee3ba4a60baa91785797d31f52a83b409e65e6bde3bcabe07",
+  "spa/eyes.png": "5f9aced4edbcd24ed910a61bd31235a02d324162ee348b9ea459227d0a7033f6",
+  "spa/hair-a.bmp": "294e409881928fec759188f700819c83981a467135b2d2e489d09ad6a31ca377",
+  "spa/mwhite.png": "d26c8c8e0bba85d852cd95b93831cdaf2e526b0f113dc55d8d39c3e40a42141f",
+  "spa/ref001-b.png": "68ef95e14ff409f83813fafb29d8c8df051b7e082b1ea169d773d9f4322ac644",
+  "spa/skin.png": "cd89ade6434967faebf2eeefdbab6af717b659c74e89b99e1f6e8dbf2db765ab",
+  "spa/skin4.png": "7a81f64e9d6c84e6493e970de2a4bf90a919c23b28277a53cf63d27f4e8e0266",
+  "spa/skintoon.bmp": "ee1b282d68160516ff6d0a82571429b6c369a40795ddde887de310a173dd8ccd",
+  "spa/skintoon4.bmp": "517cbd0921326e18c5578070eb607de8036345c629a0f705515fbbfbdeb3d3d0",
+  "spa/Socks2.png": "a6b2dcb6a14921cf212d03fe165af5c092361725adc2de9f978a92e7f002c92b",
+  "spa/SSShine1.png": "d17f942bcd59399dcbef14eef4a04f4eb892363aeaa534e25fea75cf066b9d8c",
+  "spa/SSShine2.png": "1be44e48dce2158d62e565323d3faaff81832420940ffe5a67727ee27346cdbb",
+  "Textures/body_d.png": "f0c8300379b083dd9ee7cacf065ab99d527e1b1f63efdbccafbf80746111fd52",
+  "Textures/c_CheyanneSSR01_slg_cloth1_d.png": "cf814a69f56b626572e82f2bf6ffe204246a75fe948d662f9ab0f1ef14f66c58",
+  "Textures/c_CheyanneSSR01_slg_cloth2_d.png": "b9444967d6180729b7f0fa006170177ba5a898dfcb4e15fb6d07deaa5c25307c",
+  "Textures/c_CheyanneSSR01_slg_cloth3dianchi_d.png": "aa3b61f324f1024d01d1023f23f78b4a61accd5e67c94c7c8411189d8715cbf7",
+  "Textures/c_CheyanneSSR01_slg_cloth3_d.png": "338de54d3a6e237869a0ab15ab2bdcf928475e0b17eed2a95d741336e3cf4e01",
+  "Textures/c_CheyanneSSR01_slg_cloth4_da.png": "55dc1331a7bc3a1c497ae82f0c99d09a424f4fc0d5a12458992793e2a5cf25ed",
+  "Textures/c_CheyanneSSR01_slg_cloth5_da.png": "320417403e9ab0d912f0c87949a8a67df562707ef83c0eb6b882271364177637",
+  "Textures/c_CheyanneSSR01_slg_hair_d.png": "ba3540f22054dcd8a9ff026dad4055998e7caa61bd5575dd0cffdd104aafd111",
+  "Textures/c_Cheyanne_slg_eyeblend.png": "71082b061ba742c01a52a960a88dc58399ef49c0d045ffe42405747b64740603",
+  "Textures/c_Cheyanne_slg_eye_d.png": "12dc6fbfca2ed2afef17ce2cc65ae9fe47016e6e744494fe66dc96f3f38bf52c",
+  "Textures/c_Cheyanne_slg_face_d.png": "99e2bb65354c2c6dab194908b1f88798da362bbc2aeb775fb4bbcab7c174fc75",
+  "Textures/extra.png": "998c8acc5b1596e76331a7e3805356ba345fd8884b0a7085c1eb29bcc01d56ba"
+ },
+ "clips": [
+  "c_CheyanneSSR01_BarrackEntrance_Normal",
+  "c_CheyanneSSR01_Barracksp_Behave_Stretch",
+  "c_CheyanneSSR01_ToIdle",
+  "c_CheyanneSSR01_Barracksp_Touch_Head",
+  "c_CheyanneSSR01_Barracksp_Behave_InspectExclusive",
+  "c_CheyanneSSR01_BarrackIdle",
+  "c_CheyanneSSR01_Barracksp_Camera_Aroud",
+  "c_CheyanneSSR01_Barracksp_Touch_Gun",
+  "c_CheyanneSSR01_Barracksp_Touch_Pocket",
+  "c_CheyanneSSR01_Barracksp_Camera_Look"
+ ]
+}
